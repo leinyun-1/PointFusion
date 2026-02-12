@@ -1,0 +1,10 @@
+topic: point_vae_0324
+num_threads: 4
+batch_size: 4
+
+model_path: /home/leinyun/winshare/results_2/point_fusion/point_vae_0324/model/netG_best
+learning_rate: 0.001
+num_epoch: 10001
+freq_save_ply: 50
+freq_save_test: 2000
+

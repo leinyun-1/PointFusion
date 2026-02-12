@@ -1,0 +1,8 @@
+topic: point_vae_1202
+num_threads: 6
+batch_size: 1
+
+model_path: /home/leinyun/winshare/results_2/point_fusion/point_vae_1202/model/netG_best
+
+use_octree: 1
+

@@ -1,0 +1,8 @@
+topic: point_diffusion_0323
+num_threads: 4
+batch_size: 1
+patch_nums: 1
+
+model_path: /home/leinyun/winshare/results_2/point_fusion/point_diffusion_0323/model/net_epoch_90000
+num_points: 2048
+num_inference_steps: 1000

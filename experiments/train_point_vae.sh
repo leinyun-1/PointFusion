@@ -1,0 +1,1 @@
+python apps/train_point_vae.py --config config/train_point_vae.yml

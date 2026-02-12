@@ -1,0 +1,1 @@
+python apps/eval_point_vae.py --config config/eval_point_vae.yml
